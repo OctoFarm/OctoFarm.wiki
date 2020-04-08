@@ -55,4 +55,11 @@ Enter Your First Printers information
     The production version will run without interaction, but currently there are no way to persist other than something like screen on linux, or using a service you create yourself. The logs will be outputted to /logs folder for error and standard operations. Check the error log if your server unexpectedly halts.
 
 Updating... 
-CTRL+C 
+CTRL+C or close your current session however you made it persist. 
+
+ - git pull
+ - npm update
+ - npm install 
+ - npm start
+
+Done
