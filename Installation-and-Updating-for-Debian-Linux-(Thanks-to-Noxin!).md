@@ -1,12 +1,12 @@
 
-    Install the Pre-requisites
+##     Install the Pre-requisites
 
 curl -sL https://deb.nodesource.com/setup_13.x | sudo -E bash -
 sudo apt-get install -y nodejs
 sudo apt install mongodb
 sudo apt install git
 
-    Alternative
+##     Alternative
 
 curl -sL https://deb.nodesource.com/setup_13.x | sudo -E bash -
 sudo apt-get install -y nodejs
@@ -14,13 +14,13 @@ wget https://repo.mongodb.org/apt/ubuntu/dists/bionic/mongodb-org/4.2/multiverse
 sudo dpkg -i mongodb-org-server_4.2.5_amd64.deb
 sudo apt install git
 
-    Clone the OctoFarm and cd into it's directory.
+##     Clone the OctoFarm and cd into it's directory.
 
 git clone https://github.com/NotExpectedYet/OctoFarm.git
 
 cd OctoFarm
 
-    Install NPM packages
+##     Install NPM packages
 
 npm install
 
@@ -31,13 +31,13 @@ nano config/db.js
 Change 192.168.1.5 to the mongodb server's IP Address (127.0.0.1 if you installed on the same machine, the actual IP Address otherwise), Save the File
 hostname -I (Take note of the IP Address returned here)
 
-    Start the system
+##     Start the system
 
 npm start
 
 If the last message you see is '> node app.js > production.log 2> productionError.log' You did it correctly!
 
-    Load up a browser and add your printers.
+##     Load up a browser and add your printers.
 
 Open a browser and go to http://<IP from hostname -I>:4000
 Register a New User ## Password must be six characters
