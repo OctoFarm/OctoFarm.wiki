@@ -1,4 +1,4 @@
-Download and install Docker
+## Download and install Docker
 https://hub.docker.com/editions/community/docker-ce-desktop-windows/
 (during install ensure that it is set for LINUX containers) 
 
@@ -7,19 +7,19 @@ the install will ask you to reboot
 sign up for an account with docker hub if you don't already have one
 https://hub.docker.com/signup
 
-Install Portainer (I pulled info from this site)
+## Install Portainer (I pulled info from this site)
 https://www.portainer.io/installation/
 
 
-open powershell
+## open powershell
 
-docker volume create portainer_data
-docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer
+`docker volume create portainer_data`
+`docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer`
 
-open your favorite browser and head to 
+open your favorite browser and head to:
 http://127.0.0.1:9000/
 
-create your admin account for portainer
+## create your admin account for portainer
 select Local for the docker environment you want to manager
 
 on the home page click on local in the right side (main page)
