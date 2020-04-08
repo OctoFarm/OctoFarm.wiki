@@ -23,6 +23,7 @@ http://127.0.0.1:9000/
 ## create your admin account for portainer
 select Local for the docker environment you want to manager
 
+## Setup your MongoDB Containers
 on the home page click on local in the right side (main page)
 click on container
 Click add container
@@ -36,7 +37,7 @@ Select Always
 Click Deploy the container
 
 make a note of the internal IP given, in my case it was 172.17.0.3
-
+## Setup your OcotFarm Containers
 Click add container
 Give it a name "OctoFarm"
 in the image field type octofarm/octofarm:latest
