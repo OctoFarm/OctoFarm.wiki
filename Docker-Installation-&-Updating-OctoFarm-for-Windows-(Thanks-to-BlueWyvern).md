@@ -53,3 +53,11 @@ Click Restart Policy and set to always
 Click Deploy the container
 
 give it a moment and head on over to http://127.0.0.1:4000/ and start using OctoFarm!
+
+## Updating
+Head over to your portainer installation in your favourite browser: 
+http://127.0.0.1:9000/
+
+Go into the OctoFarm container and click Recreate! 
+
+Done.
