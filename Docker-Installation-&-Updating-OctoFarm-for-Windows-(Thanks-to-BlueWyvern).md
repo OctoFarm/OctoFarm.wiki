@@ -11,7 +11,7 @@ https://hub.docker.com/signup
 https://www.portainer.io/installation/
 
 
-## open powershell
+open powershell
 
 `docker volume create portainer_data`
 
@@ -20,7 +20,8 @@ https://www.portainer.io/installation/
 open your favorite browser and head to:
 http://127.0.0.1:9000/
 
-## create your admin account for portainer
+create your admin account for portainer
+
 select Local for the docker environment you want to manager
 
 ## Setup your MongoDB Container
