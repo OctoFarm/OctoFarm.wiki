@@ -1,1 +1,7 @@
 Welcome to the OctoFarm wiki!
+
+Due to me been a one man band the majority of the work here has been donated by the wonderful members in my discord! 
+
+You can thank them for all of these instructions. It gives me plenty of time to focus on development and making this platform stable with great features. Big thanks to everyone mentioned here, and on the discord who continue to support the work, not just with Patreon/Donations but with helping users out who struggle with the installation steps. 
+
+[![Chris Riley Installation Video](https://img.youtube.com/vi/9U-QTOmx49c&lc=UgzdyVdzuEwtsUNt1994AaABAg.97CJNJcJV9997EteaZmOwu/0.jpg)](https://www.youtube.com/watch?v=9U-QTOmx49c&lc=UgzdyVdzuEwtsUNt1994AaABAg.97CJNJcJV9997EteaZmOwu)
