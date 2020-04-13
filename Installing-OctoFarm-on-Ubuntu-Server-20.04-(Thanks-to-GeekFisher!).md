@@ -1,5 +1,5 @@
-## # Installing OctoFarm on Ubuntu Server 20.04
-## # GeekFisher’s Guide April 12th 2020 version
+## Installing OctoFarm on Ubuntu Server 20.04
+## GeekFisher’s Guide April 12th 2020 version
 Key points prior to installation:
 1. Choose an IP Address you want to use
 a. Statically assign it from your DHCP Server prior to first install
