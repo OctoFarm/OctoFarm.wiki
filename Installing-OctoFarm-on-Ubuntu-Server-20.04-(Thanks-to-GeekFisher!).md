@@ -39,9 +39,9 @@ Edit mongoDB file:
 `sudo nano db.js`
 Make it look like this with the localhost update:
 
-`module.exports = {`
-`MongoURI: "mongodb://localhost:27017/octofarm"`
-`};`
+`module.exports = {
+MongoURI: "mongodb://localhost:27017/octofarm"
+};`
 
 Backup a directory to OctoFarm:
 `cd ..`
