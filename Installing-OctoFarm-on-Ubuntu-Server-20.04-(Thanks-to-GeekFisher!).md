@@ -18,14 +18,12 @@ Update Ubuntu Server 20.04:
 Reboot after update, especially if the kernel was upgraded:
 `sudo reboot`
 ### Install nodejs:
-`wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash`
-`source ~/.profile`
+`wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash source ~/.profile`
 `nvm ls-remote` (So you know which version is the latest)
 `nvm install 13.x.x `(whichever version was the most recent one)
 Check nodeJS version​ ​ MUST BE​ 13 or later​ :
 `nodejs --version`
-### Install MongoDB and git: (git was installed default on my fresh deployment but won’t hurt anything
-trying)
+### Install MongoDB and git: (git was installed default on my fresh deployment but won’t hurt anything trying)
 `sudo apt install mongodb git`
 Download OctoFarm:
 `git clone https://github.com/NotExpectedYet/OctoFarm.git`
