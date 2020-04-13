@@ -33,36 +33,59 @@ Check nodeJS version​ ​ MUST BE​ 13 or later​ :
 `npm install`
 ### Change to config:
 `cd config`
+
 Edit mongoDB file:
+
 `sudo nano db.js`
 Make it look like this with the localhost update:
+
 `module.exports = {`
 `MongoURI: "mongodb://localhost:27017/octofarm"`
 `};`
+
 Backup a directory to OctoFarm:
 `cd ..`
+
 Start OctoFarm
 `npm start`
+
 Install PM2:
+
 `sudo npm install -g pm2`
+
 Start app under PM2:
+
 `pm2 start app.js`
+
 Generate the systemd command:
+
 `pm2 startup systemd`
+
 Copy and paste the systemd command(​ change for your home directory​ )
+
 `sudo env PATH=$PATH:/usr/bin /usr/local/lib/node_modules/pm2/bin/pm2 startup systemd -u ​ srv​ --hp /home/​srv`
 Save PM2 settings:
+
 `pm2 save`
 Show your apps:
+
 `pm2 list`
+
 Reboot to make sure PM2 is working:
+
 `sudo reboot`
 Create a new user for management purposes:
+
 `sudo adduser ​ newusername `​ and answer the questions. This will create a home directory as /home/​newusername
 Add the new user to sudo group so it has sudo access
+
 `sudo usermod -aG sudo ​ newusername`
 ### References:
+
 [Create a sudo user on ubuntu](https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/)
+
 [Install nodejs on Ubuntu](https://linuxconfig.org/how-to-install-node-js-on-ubuntu-20-04-lts-focal-fossa)
+
 Chris Riley’s video about Octofarm
+
 [Chris Riley's OctoFarm Installation Video](https://www.youtube.com/watch?v=9U-QTOmx49c&t=958s)
