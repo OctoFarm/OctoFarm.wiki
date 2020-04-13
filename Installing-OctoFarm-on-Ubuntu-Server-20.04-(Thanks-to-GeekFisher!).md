@@ -1,15 +1,15 @@
 # Installing OctoFarm on Ubuntu Server 20.04
-# GeekFisher’s Guide April 12th 2020 version
-## Key points prior to installation:
+## GeekFisher’s Guide April 12th 2020 version
+### Key points prior to installation:
 1. Choose an IP Address you want to use
 a. Statically assign it from your DHCP Server prior to first install
 2. If running a VM, 1GB is the bare minimum, I used 2 cores 2GB and it runs fine with four printers.
-Ubuntu Server 20.04 installation specs:
+### Ubuntu Server 20.04 installation specs:
 It will ask you about upgrading the installer, let it go as it only takes a few seconds and works just fine
 afterwards.
 Packages to choose from when installing:
 Install nothing but OpenSSH.
-User creation:
+### User creation:
 I highly suggest creating the user as full name “Service User” and username srv as this user will only be
 used to run Octofarm instance. Everything will be installed in /home/srv. You will create another user
 after the first server boot if you follow this guide.
@@ -17,22 +17,22 @@ Update Ubuntu Server 20.04:
 sudo apt-get update && sudo apt-get dist-upgrade -y
 Reboot after update, especially if the kernel was upgraded:
 sudo reboot
-Install nodejs:
+### Install nodejs:
 wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
 source ~/.profile
 nvm ls-remote (So you know which version is the latest)
 nvm install 13.x.x (whichever version was the most recent one)
 Check nodeJS version​ ​ MUST BE​ 13 or later​ :
 nodejs --version
-Install MongoDB and git: (git was installed default on my fresh deployment but won’t hurt anything
+### Install MongoDB and git: (git was installed default on my fresh deployment but won’t hurt anything
 trying)sudo apt install mongodb git
 Download OctoFarm:
 git clone https://github.com/NotExpectedYet/OctoFarm.git
-Change into the OctoFarm directory:
+### Change into the OctoFarm directory:
 cd OctoFarm
-Do the NPM install:
+### Do the NPM install:
 npm install
-Change to config:
+### Change to config:
 cd config
 Edit mongoDB file:
 sudo nano db.js
@@ -63,8 +63,8 @@ sudo adduser ​ newusername ​ and answer the questions. This will create a ho
 /home/​ newusername
 Add the new user to sudo group so it has sudo access
 sudo usermod -aG sudo ​ newusername
-References:
-https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
-https://linuxconfig.org/how-to-install-node-js-on-ubuntu-20-04-lts-focal-fossa
+### References:
+[Create a sudo user on ubuntu](https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/)
+[Install nodejs on Ubuntu](https://linuxconfig.org/how-to-install-node-js-on-ubuntu-20-04-lts-focal-fossa)
 Chris Riley’s video about Octofarm
-https://www.youtube.com/watch?v=9U-QTOmx49c&t=958s
+[Chris Riley's OctoFarm Installation Video](https://www.youtube.com/watch?v=9U-QTOmx49c&t=958s)
