@@ -25,9 +25,7 @@ Check nodeJS version​ ​ MUST BE​ 13 or later​ :
 `nodejs --version`
 ### Install MongoDB and git: (git was installed default on my fresh deployment but won’t hurt anything trying)
 `sudo apt install mongodb git`
-
-Download OctoFarm:
-
+### Download OctoFarm:
 `git clone https://github.com/NotExpectedYet/OctoFarm.git`
 ### Change into the OctoFarm directory:
 `cd OctoFarm`
