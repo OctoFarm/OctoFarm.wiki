@@ -1,6 +1,6 @@
-## Installing OctoFarm on Ubuntu Server 20.04
-## GeekFisher’s Guide April 12th 2020 version
-Key points prior to installation:
+# Installing OctoFarm on Ubuntu Server 20.04
+# GeekFisher’s Guide April 12th 2020 version
+## Key points prior to installation:
 1. Choose an IP Address you want to use
 a. Statically assign it from your DHCP Server prior to first install
 2. If running a VM, 1GB is the bare minimum, I used 2 cores 2GB and it runs fine with four printers.
