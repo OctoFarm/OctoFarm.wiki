@@ -11,58 +11,58 @@ Packages to choose from when installing:
 Install nothing but OpenSSH.
 ### User creation:
 I highly suggest creating the user as full name “Service User” and username srv as this user will only be
-used to run Octofarm instance. Everything will be installed in /home/srv. You will create another user
+used to run Octofarm instance. Everything will be installed in `/home/srv`. You will create another user
 after the first server boot if you follow this guide.
 Update Ubuntu Server 20.04:
-sudo apt-get update && sudo apt-get dist-upgrade -y
+`sudo apt-get update && sudo apt-get dist-upgrade -y`
 Reboot after update, especially if the kernel was upgraded:
-sudo reboot
+`sudo reboot`
 ### Install nodejs:
-wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
-source ~/.profile
-nvm ls-remote (So you know which version is the latest)
-nvm install 13.x.x (whichever version was the most recent one)
+`wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash`
+`source ~/.profile`
+`nvm ls-remote` (So you know which version is the latest)
+`nvm install 13.x.x `(whichever version was the most recent one)
 Check nodeJS version​ ​ MUST BE​ 13 or later​ :
-nodejs --version
+`nodejs --version`
 ### Install MongoDB and git: (git was installed default on my fresh deployment but won’t hurt anything
-trying)sudo apt install mongodb git
+trying)
+`sudo apt install mongodb git`
 Download OctoFarm:
-git clone https://github.com/NotExpectedYet/OctoFarm.git
+`git clone https://github.com/NotExpectedYet/OctoFarm.git`
 ### Change into the OctoFarm directory:
-cd OctoFarm
+`cd OctoFarm`
 ### Do the NPM install:
-npm install
+`npm install`
 ### Change to config:
-cd config
+`cd config`
 Edit mongoDB file:
-sudo nano db.js
+`sudo nano db.js`
 Make it look like this with the localhost update:
-module.exports = {
-MongoURI: "mongodb://localhost:27017/octofarm"
-};
+`module.exports = {`
+`MongoURI: "mongodb://localhost:27017/octofarm"`
+`};`
 Backup a directory to OctoFarm:
-cd ..
+`cd ..`
 Start OctoFarm
-npm start
+`npm start`
 Install PM2:
-sudo npm install -g pm2
+`sudo npm install -g pm2`
 Start app under PM2:
-pm2 start app.js
+`pm2 start app.js`
 Generate the systemd command:
-pm2 startup systemd
+`pm2 startup systemd`
 Copy and paste the systemd command(​ change for your home directory​ )
-sudo env PATH=$PATH:/usr/bin /usr/local/lib/node_modules/pm2/bin/pm2 startup systemd -u ​ srv​ --hp
-/home/​ srvSave PM2 settings:
-pm2 save
+`sudo env PATH=$PATH:/usr/bin /usr/local/lib/node_modules/pm2/bin/pm2 startup systemd -u ​ srv​ --hp /home/​srv`
+Save PM2 settings:
+`pm2 save`
 Show your apps:
-pm2 list
+`pm2 list`
 Reboot to make sure PM2 is working:
-sudo reboot
+`sudo reboot`
 Create a new user for management purposes:
-sudo adduser ​ newusername ​ and answer the questions. This will create a home directory as
-/home/​ newusername
+`sudo adduser ​ newusername `​ and answer the questions. This will create a home directory as /home/​newusername
 Add the new user to sudo group so it has sudo access
-sudo usermod -aG sudo ​ newusername
+`sudo usermod -aG sudo ​ newusername`
 ### References:
 [Create a sudo user on ubuntu](https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/)
 [Install nodejs on Ubuntu](https://linuxconfig.org/how-to-install-node-js-on-ubuntu-20-04-lts-focal-fossa)
