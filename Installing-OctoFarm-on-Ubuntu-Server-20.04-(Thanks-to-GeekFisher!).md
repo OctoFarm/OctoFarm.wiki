@@ -13,7 +13,7 @@ Install nothing but OpenSSH.
 I highly suggest creating the user as full name “Service User” and username srv as this user will only be
 used to run Octofarm instance. Everything will be installed in `/home/srv`. You will create another user
 after the first server boot if you follow this guide.
-Update Ubuntu Server 20.04:
+### Update Ubuntu Server 20.04:
 `sudo apt-get update && sudo apt-get dist-upgrade -y`
 Reboot after update, especially if the kernel was upgraded:
 `sudo reboot`
