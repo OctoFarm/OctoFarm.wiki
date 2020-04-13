@@ -1,5 +1,5 @@
-# Installing OctoFarm on Ubuntu Server 20.04
-## GeekFisher’s Guide April 12th 2020 version
+# Installation d’OctoFarm sur Ubuntu Server 20.04
+## Guide GeekFisher version 12 avril 2020
 ### Quelques points avant l’installation:
 1. Choisissez l’adresse IP que vous comptez utiliser
 2. Configurez l’assignation statique dans votre routeur pare-feu si désiré. Je le suggère, ça facilite
