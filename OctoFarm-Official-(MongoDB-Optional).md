@@ -1,12 +1,13 @@
 BIG thanks to knoker for the help with this!
 
 ```sh
-docker run -d --name octofarm -e "MONGO=mongodb://172.17.0.2/octofarm" -p4000:4000 octofarm/octofarm -v '<your persistent folder>/OctoFarm/config/':'/app/serverConfig/':'rw' -v '<your persistent folder>/OctoFarm/logs/':'/app/logs/':'rw'
+docker run -d --name octofarm -e "MONGO=mongodb://172.17.0.2/octofarm" -p4000:4000 octofarm/octofarm -e "TZ=America/Chicago" -v '<your persistent folder>/OctoFarm/config/':'/app/serverConfig/':'rw' -v '<your persistent folder>/OctoFarm/logs/':'/app/logs/':'rw'
 ```
 
 Environment Variables
 
 - MONGO = contains mongodb connection string
+- TZ = local timezone code e.g. "America/Chicago" [Database of TimeZone Values Here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
 
 Ports
 
