@@ -18,7 +18,7 @@ Go into OctoFarm alerts so System -> Alerts and create a new alert.
 
 Trigger: Pick the trigger you would like. 
 
-Script Location: /home/octofarm/printerAlert.sh
+Script Location: /home/octofarm/printerAlert.sh - Where ever you saved the script.
 
 Message: What ever message you would like. Make sure to check the Variable List and see what information is available to pass through. 
 
