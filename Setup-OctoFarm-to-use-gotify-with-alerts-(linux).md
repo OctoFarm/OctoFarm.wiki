@@ -1,4 +1,4 @@
-Setting up [Gofity](https://github.com/gotify) for OctoFarm alerts
+Setup OctoFarm to use [Gofity](https://github.com/gotify) with alerts (linux)
 
 ### Prerequisites
  - Gotify installed and working and knowledge how to setup a new key. 
