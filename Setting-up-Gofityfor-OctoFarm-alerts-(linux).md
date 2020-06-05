@@ -12,8 +12,9 @@ Open your favorite file editor and past in the below making sure to replace the 
 `#!/bin/bash          
 curl "{url}/message?token={token}" -F "title=OctoFarm Alert" -F "message=$1" -F "priority=5"` 
 
-make sure your script is set as executable and the user running nodejs can access the script. 
+make sure your script is set as executable and the user running nodejs can access the script. Also take note of the full path for your script. 
 
+#### Setup OctoFarm.
 Go into OctoFarm alerts so System -> Alerts and create a new alert. 
 
 Trigger: Pick the trigger you would like. 
@@ -28,6 +29,6 @@ Example:
 
 Click save and your done, it will listen for that event and fire your script. 
 
-Examples below: 
+#### Example
 ![](https://i.ibb.co/xCp2NMwtps://i.ibb.co/xCp2NMw/Screenshot-from-2020-06-05-14-12-01.png)
 ![](https://i.ibb.co/8Y2WCJf/Screenshot-from-2020-06-05-14-11-24.png)
