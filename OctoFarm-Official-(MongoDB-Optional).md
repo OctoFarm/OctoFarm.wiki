@@ -3,7 +3,7 @@
 BIG thanks to knoker for the help with this!
 
 ```
-docker run -d --name octofarm -e "MONGO=mongodb://172.17.0.2/octofarm" -p4000:4000 octofarm/octofarm -e "TZ=America/Chicago" -v '<your persistent folder>/OctoFarm/config/':'/app/serverConfig/':'rw' -v '<your persistent folder>/OctoFarm/logs/':'/app/logs/':'rw'
+docker run -d --name octofarm -e "MONGO=mongodb://172.17.0.2/octofarm" -p4000:4000 octofarm/octofarm -e "TZ=America/Chicago" -v '<your persistent folder>/OctoFarm/scripts/':/scripts/':'rw' -v '<your persistent folder>/OctoFarm/logs/':'/app/logs/':'rw'
 ```
 
 Environment Variables
@@ -18,7 +18,7 @@ Ports
 Paths
 
 ```
-- <your persistent folder>/OctoFarm/config/':'/app/serverConfig/
+- <your persistent folder>/OctoFarm/scripts/':'/scripts/
 - <your persistent folder>/OctoFarm/logs/':'/app/logs/
 ```
 
