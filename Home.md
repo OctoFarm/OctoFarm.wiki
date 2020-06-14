@@ -7,7 +7,7 @@ Note: Raspberry Pi's Raspbian OS doesn't officially support running MongoDB yet 
 
 ### Supported Browsers
 Currently OctoFarm only support Chrome, Chromium and Firefox. No other browsers have been tested and may produce bugs. Use one of the supported browsers for the best experience. 
-#### Firefox currently has a bug where you can't add printers. This is down to firefox not handling editable html fields properly and you will need to use Chrome to input printers. 
+ - Firefox currently has a bug where you can't add printers. This is down to firefox not handling editable html fields properly and you will need to use Chrome to input printers. 
 
 
 ### Prerequisites
