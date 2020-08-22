@@ -1,5 +1,9 @@
 Welcome to the OctoFarm wiki!
 
+## OctoPrint 1.4.1+ 
+
+Currently there are issues with using the Global API Key to connect to these instances of OctoPrint. Please use the first user you setup on OctoPrint and a generated Application / User API key from this user to connect. I will be updating OctoFarm to work better with all permission sets eventually but for now this will allow a connection to be established. 
+
 ### Platform
 Confirmed working on: Linux (Ubuntu, Debian), RaspberryPi (Ubuntu 64, see Rasbian Note), Windows 10. Should also work on but not tested: MacOS, anything else nodejs will run on.
 
