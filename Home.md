@@ -16,8 +16,8 @@ Currently OctoFarm only support Chrome, Chromium and Firefox. No other browsers 
 
 ### Prerequisites
 - [MongoDB](https://www.mongodb.com/) - v3.6+
-- [NodeJS](https://nodejs.org/) - v12,13 (not 14 currently as there's a mongo change I need to implement.) 
-- [NPM](https://www.npmjs.com/) - v6+
+- [NodeJS](https://nodejs.org/) - v12.18.4 (Currently only supporting LTS version of nodejs)
+- [NPM](https://www.npmjs.com/) - v6+ (comes with LTS version of nodejs)
 - [OctoPrint](https://octoprint.org) - v1.3.9+
 
 On your OctoPrint instance
