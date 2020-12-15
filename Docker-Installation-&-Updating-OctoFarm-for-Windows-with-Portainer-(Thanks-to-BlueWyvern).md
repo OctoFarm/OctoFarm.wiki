@@ -1,3 +1,6 @@
+DEPRICATED: https://octofarm.net/installation
+
+
 ## Download and install Docker
 https://hub.docker.com/editions/community/docker-ce-desktop-windows/
 (during install ensure that it is set for LINUX containers) 
