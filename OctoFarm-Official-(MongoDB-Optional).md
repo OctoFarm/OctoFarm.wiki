@@ -1,3 +1,5 @@
+
+DEPRICATED: https://octofarm.net/installation
 # OctoFarm Official (MongoDB Optional)
 
 BIG thanks to knoker for the help with this!
