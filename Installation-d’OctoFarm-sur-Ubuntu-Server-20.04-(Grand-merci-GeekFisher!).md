@@ -1,3 +1,5 @@
+DEPRICATED: https://octofarm.net/installation
+
 # Installation d’OctoFarm sur Ubuntu Server 20.04 (Grand merci GeekFisher!)
 
 ## Guide GeekFisher version 12 avril 2020
