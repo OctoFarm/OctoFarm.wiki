@@ -1,3 +1,6 @@
+DEPRICATED: https://octofarm.net/installation
+
+
 # Installation and Updating for Debian Linux (Thanks to Noxin!)
 
 ## Install the Pre-requisites
